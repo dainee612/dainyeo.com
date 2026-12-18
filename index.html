@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dain Yeo</title>
+<meta name="description" content="Dain Yeo's page.">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%231f1b16'/%3E%3Ctext x='32' y='45' font-family='Georgia,serif' font-size='38' text-anchor='middle' fill='%23faf7f2'%3ED%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    --paper: #faf7f2;
+    --ink: #1f1b16;
+    --soft: #5c544a;
+    --rule: #d9d0c3;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --paper: #16130f;
+      --ink: #f1ebe1;
+      --soft: #b3a999;
+      --rule: #3a342c;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    min-height: 100vh;
+    min-height: 100svh;
+    display: grid;
+    place-items: center;
+    padding: 2.5rem 1.5rem;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: ui-serif, "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    line-height: 1.6;
+  }
+  main { width: 100%; max-width: 34rem; }
+  h1 {
+    margin: 0;
+    font-size: clamp(2.75rem, 12vw, 5rem);
+    font-weight: 400;
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    overflow-wrap: break-word;
+  }
+  hr {
+    width: 3rem;
+    height: 1px;
+    margin: 2rem 0;
+    border: 0;
+    background: var(--rule);
+  }
+  p {
+    margin: 0 0 1.1rem;
+    font-size: clamp(1.0625rem, 2.6vw, 1.1875rem);
+    color: var(--soft);
+  }
+  p:last-child { margin-bottom: 0; }
+  .lead { color: var(--ink); }
+</style>
+</head>
+<body>
+<main>
+  <h1>Dain Yeo</h1>
+  <hr>
+  <p class="lead">Hello. This is Dain's page.</p>
+  <p>For now it holds only her name, which is a fine place to start: the best pages begin blank.</p>
+  <p>It was made as a gift, because nice people should have a corner of the internet to call their own. What goes here next is hers to decide.</p>
+</main>
+</body>
+</html>
